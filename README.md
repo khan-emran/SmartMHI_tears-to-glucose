@@ -27,13 +27,13 @@ GlucoSight is a concept design for education. It is not a medical device and giv
 - LensTrack, our app UI design, embedded as a live simulator
 - A 14-day pilot study plan, forecast and risks
 - Conclusion, discussion questions and 19 references
-- The presenters
+- The team: course instructor and presenters
 
 ## Project structure
 
 ```
 .
-├── index.html   # the whole site: HTML, CSS, JS and presenter photos in one file
+├── index.html   # the whole site: HTML, CSS, JS and team photos in one file
 └── README.md
 ```
 
@@ -60,6 +60,10 @@ python3 -m http.server 8000
 
 1. In the repository, go to Settings, then Pages.
 2. Set the source to the `main` branch, root folder.
+
+## Course instructor
+
+Mei-Ju May Chen 陳玫如, Assistant Professor, National Taiwan University
 
 ## Presenters
 
