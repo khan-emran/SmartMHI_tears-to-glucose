@@ -2,7 +2,7 @@
 
 A smart contact lens for needle-free diabetes monitoring. This is the website for our final project in Smart Medicine and Health Informatics (November 2026).
 
-**Live site:** _add your Vercel link here_
+**Live site:** https://smart-mhi-tears-to-glucose.vercel.app
 **App prototype (LensTrack):** https://yc030772.github.io/LensTrack/
 
 ## What the project is about
