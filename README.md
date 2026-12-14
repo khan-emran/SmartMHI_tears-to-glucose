@@ -68,7 +68,7 @@ python3 -m http.server 8000
 | Emran Khan 甘宜仁 |
 | Thanh Van Vo |
 | 陳弈辰 |
-| Hoang Nam Phan |
+| Hoang Nam Phan 潘黃南 |
 | Khaing Nyein Nyein Phyu 楊佳希 |
 
 ## Sources
