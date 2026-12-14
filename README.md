@@ -71,7 +71,7 @@ Mei-Ju May Chen 陳玫如, Assistant Professor, National Taiwan University
 | --- |
 | Emran Khan 甘宜仁 |
 | Thanh Van Vo 武雲青 |
-| 陳弈辰 |
+| Yichen Chen 陳弈辰 |
 | Hoang Nam Phan 潘黃南 |
 | Khaing Nyein Nyein Phyu 楊佳希 |
 
